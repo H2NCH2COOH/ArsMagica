@@ -1,7 +1,7 @@
 Tacitus ex Bonisagus
 
 Size: 0
-Age: 38
+Age: 39
 Apparent age: 34
 Decrepitude: 0
 Warping Score: 5 (24)
@@ -43,7 +43,7 @@ Abilities:
     Intrigue (Plotting): 1
     Artes Liberales (Ceremonial magic): 1
     Philosophiae (Ceremonial magic): 1
-    Durenmar Lore (Politics): 1 (3)
+    Durenmar Lore (Politics): 1 (5)
     Order of Hermes Lore (Bonisagus): 1
     Code of Hermes (History): 1
     Dominion Lore (Metaphysica): 1
@@ -53,7 +53,7 @@ Abilities:
     Profession Scribe (Copying): 2 (6)
     Concentration (Avoiding Twilight): 4
     Penetration (Pe): 1
-    Magic Theory (Experimentation): 10 (29)
+    Magic Theory (Experimentation): 10 (38)
     Parma Magica (Vim): 1
     Parma Metaphysica (Magic): 6
 
@@ -100,12 +100,13 @@ Spells:
     Wind of Mundane Silence (PeVi 40)
     Aegis of the Hearth (ReVi 30, Mastery 1, Magic Resistance)
     Blunting the Magical Edge (PeVi 30, Mastery 1, Penetration)
+    The Mundane Cocoon (PeVi 35, Mastery 1, Penetration)
 
 Laboratory:
-    Size: 0 (0)
-    Refinement: +1
+    Size: 0 (-1)
+    Refinement: +2
     Upkeep: +2
-    Safety: +5
+    Safety: +6
     Health: 0
     Aesthetics: +3
     General Quality: 0
@@ -278,6 +279,12 @@ Life:
         Summer: Build Greater Feature (Antechamber) and Greater Focus (Antechamber) 2/2, 2exp on Durenmar Lore.
         Autumn: Experiment on Blunting the Magical Edge, No benefit, Discovery (+3), 3exp on Magic Theory.
         Winter: Stabilize on Blunting the Magical Edge, Complete failure, 3exp on Magic Theory.
+                Aging total: -4.
+    Year 1238:
+        Spring: Increase laboratory Refinement, 2exp on Durenmar Lore.
+        Summer: Stabilize on Blunting the Magical Edge, 6 Breakthrough Points towards Vim Unita, 3exp on Magic Theory.
+        Autumn: Experiment on Peeling the Deceiving Glamour, Disaster (2), 3exp on Magic Theory.
+        Winter: Experiment on Peeling the Deceiving Glamour, +2 experiment bonus, Modified effect (The Mundane Cocoon), Discovery (-1), 3exp on Magic Theory.
                 Aging total: -4.
 
 Creations:
@@ -462,6 +469,17 @@ Creations:
             Base 20, +2' Touch = 30
         Lab Total at creation:
             Pe 12 + Vi 12 + Int 5 + Magic Theory 13 + Aura 7 + Inventive Genius 6 + lab bonus 7 = 62
+
+    The Mundane Cocoon
+        Type:
+            Spell
+        Effect:
+            PeVi, R: Touch, D: Sun, T: Ind
+            Suppress the magic nature of the target with Magic Might 15 or lower. As long as this spell is in effect, any supernatural capabilities related to the target's Magic Might, including the Magic Resistance, is removed and the target would be treated as mundane to anyone or any effect. The exact result depends upon the target. For example, magic animals lose all powers but don't normally change physically, a dragon would not be able to breath fire, but would still have its flight. Elementals would revert to mundane matter, and would re-rarefy if enough such matter are still together when this spell ends. Spirit would disappear and normally would not reappear when this spell ends. This spell ends when the target is killed or destroyed, so its remains would be magical as normal. One result of this spell is that it changes how the target appears to Wards, so a dragon would be able to pass Wards against magical animals/creatures, but would not be able to pass Wards against mundane animals. This spell remains on the target for its duration so can be detected and dispelled. This means an Aegis of the Hearth would still block a magical creature under this spell if this spell is dispelled by the Aegis. This spell must penetrate the Vim-based Magic Resistance of the target.
+        Level:
+            Base 20, +1' Touch, +2' Sun = 35
+        Lab Total at creation:
+            Pe 12 + Vi 12 + Int 5 + Magic Theory 13 + Aura 7 + S.S.B. 6 + Inventive Genius 6 + lab bonus 7 + experiment bonus 2 = 70
 
 Planned Creations:
     Vis Fundamentalis
