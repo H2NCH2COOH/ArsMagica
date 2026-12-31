@@ -1,7 +1,7 @@
 Tacitus ex Bonisagus
 
 Size: 0
-Age: 41
+Age: 42
 Apparent age: 35
 Decrepitude: 0
 Warping Score: 5 (24)
@@ -44,7 +44,7 @@ Abilities:
     Intrigue (Plotting): 1
     Artes Liberales (Ceremonial magic): 1
     Philosophiae (Ceremonial magic): 1
-    Durenmar Lore (Politics): 2 (3)
+    Durenmar Lore (Politics): 2 (5)
     Order of Hermes Lore (Bonisagus): 1
     Code of Hermes (History): 1
     Dominion Lore (Metaphysica): 1
@@ -54,7 +54,7 @@ Abilities:
     Profession Scribe (Copying): 2 (8)
     Concentration (Avoiding Twilight): 4
     Penetration (Pe): 1
-    Magic Theory (Experimentation): 10 (47)
+    Magic Theory (Experimentation): 11 (1)
     Parma Magica (Vim): 1
     Parma Metaphysica (Magic): 6
 
@@ -102,12 +102,13 @@ Spells:
     Aegis of the Hearth (ReVi 30, Mastery 1, Magic Resistance)
     Blunting the Magical Edge (PeVi 30, Mastery 1, Penetration)
     The Mundane Cocoon (PeVi 35, Mastery 1, Penetration)
+    Peeling the Deceiving Glamour (ReVi 30, Mastery 1, Penetration)
 
 Laboratory:
-    Size: 0 (0)
-    Refinement: +4
+    Size: 0 (-1)
+    Refinement: +5
     Upkeep: +2
-    Safety: +8
+    Safety: +9
     Health: 0
     Aesthetics: +5
     General Quality: 0
@@ -301,6 +302,12 @@ Life:
         Winter: Compile lab text on Blunting the Magical Edge and The Mundane Cocoon, 2exp on Profession Scribe.
                 Give both lab texts to Prima Murion, 20 Bonisagus House Acclaim Points.
                 Aging total: 4.
+    Year 1241:
+        Spring: Increase laboratory Refinement, 2exp on Durenmar Lore.
+        Summer: Experiment on Peeling the Deceiving Glamour, +1 experiment bonus, Modified effect (restricted), Discovery (-1), 3exp on Magic Theory.
+        Autumn: Stabilize on Peeling the Deceiving Glamour, No benefit, 3exp on Magic Theory.
+        Winter: Stabilize on Peeling the Deceiving Glamour, 6 Breakthrough Points towards Vim Unita, 3exp on Magic Theory.
+                Aging total: -6.
 
 Creations:
     Wand of Mundane Silence
@@ -495,6 +502,18 @@ Creations:
             Base 20, +1' Touch, +2' Sun = 35
         Lab Total at creation:
             Pe 12 + Vi 12 + Int 5 + Magic Theory 13 + Aura 7 + S.S.B. 6 + Inventive Genius 6 + lab bonus 7 + experiment bonus 2 = 70
+
+    Peeling the Deceiving Glamour
+        Type:
+            Spell
+        Effect:
+            PeVi, R: Voice, D: Mom, T: Ind
+            Reduce the Penetration of a faerie effect by 30 if its Penetration is lower than this spell's Penetration.
+            This spell cannot be cast while touching iron.
+        Level:
+            Base 20, +2' Touch = 30
+        Lab Total at creation:
+            Pe 12 + Vi 12 + Int 5 + Magic Theory 13 + Aura 7 + S.S.B. 6 + Inventive Genius 6 + lab bonus 10 + experiment bonus 1 = 72
 
 Planned Creations:
     Vis Fundamentalis
